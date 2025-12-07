@@ -1,0 +1,103 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+/* Optional spacing for form pages */
+.form-container {
+    padding-top: 50px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.card {
+   
+  max-width: 100%;
+
+
+}
+
+/* Inputs */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    transition: border-color 0.2s ease-in-out;
+}
+
+input:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 4px rgba(0, 86, 179, 0.2);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+button[type="submit"]:hover {
+    background-color: #004090;
+}
+
+/* Navbar shadow */
+.navbar {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+
+
+}
+
+.dropdown-menu {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+
+/* Default light theme */
+:root {
+  --bg-color: #fff;
+  --text-color: #000;
+  --card-bg: #f9f9f9;
+  --btn-bg: #0d6efd;
+  --btn-text: #fff;
+}
+
+/* Dark theme overrides */
+[data-theme='dark'] {
+  --bg-color: #121212;
+  --text-color: #f1f1f1;
+  --card-bg: #1e1e1e;
+  --btn-bg: #2563eb;
+  --btn-text: #fff;
+}
+
+/* Apply vars globally */
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.card {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+}
+
+.btn-primary {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+}
+
+.navbar,
+.dropdown-menu {
+  background-color: var(--card-bg);
+  transition: background-color 0.3s ease;
+}
+
+}
+
+
+
